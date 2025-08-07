@@ -78,6 +78,4 @@ The example app described is a **"Chat with your PDF"** tool.
 
 LangChain helps you move from **just calling an LLM** to **building a complete AI application**, by handling all glue code and orchestration.
 
-The rest of the video series dives deeper into ecosystem components and building real projects step-by-step.
-
 ---
